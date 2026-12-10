@@ -3,7 +3,7 @@
 		<swiper class="index-swiper" circular autoplay
 			@change="handleChange">
 			<swiper-item v-for="(item, idx) in swipers">
-				<image mode="widthFix" :src="item" webp></image>
+				<image mode="widthFix" :src="item"></image>
 			</swiper-item>
 		</swiper>
 		<view class="dot">
@@ -17,13 +17,13 @@
 </template>
 
 <script setup>
-import { ref } from 'vue';
+	import { ref } from 'vue';
 
 	const swipers = [
 		"/static/swiper/swiper4.jpg",
-		"/static/swiper/swiper1.webp",
-		"/static/swiper/swiper2.webp",
-		"/static/swiper/swiper3.webp",
+		"/static/swiper/swiper1.png",
+		"/static/swiper/swiper2.png",
+		"/static/swiper/swiper3.png",
 	]
 	const currentIndex = ref(0);
 
@@ -34,6 +34,9 @@ import { ref } from 'vue';
 </script>
 
 <style lang="scss">
+	wx-swiper {
+		height: auto;
+	}
 	.swiper-container {
 		position: relative;
 		.index-swiper {
@@ -49,7 +52,7 @@ import { ref } from 'vue';
 		}
 		.dot {
 			position: absolute;
-			bottom: 15px;
+			bottom: 55px;
 			width: 100%;
 			display: flex;
 			justify-content: center;

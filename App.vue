@@ -13,9 +13,10 @@
 	}
 </script>
 
-<style>
+<style lang="scss">
 	/*每个页面公共css */
 	page {
 		background-color: #f3f3f3;
+		color: $base-font-color;
 	}
 </style>

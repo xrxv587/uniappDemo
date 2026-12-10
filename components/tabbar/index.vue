@@ -2,7 +2,7 @@
 	<view class="tabbar-container">
 		<view v-for="(item, index) in tabbar" @click="handleSwitch(index)"
 			:class="{'tabbar-item': true, 'active': current === index}">
-			<image mode="widthFix" class="tabbar-icon" :src="current === index ? item.icon_a : item.icon"></image>
+			<image webp mode="widthFix" class="tabbar-icon" :src="current === index ? item.icon_a : item.icon"></image>
 			<view class="tabbar-text">{{item.text}}</view>
 		</view>
 	</view>
@@ -92,7 +92,7 @@
 		.active {
 			background-color: #fff;
 			.tabbar-text {
-				color: #1527c2;
+				color: $theme-font-color;
 			}
 		}
 	}
